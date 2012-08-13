@@ -5,4 +5,4 @@ If you'd like to contribute to developing myRobogals, setup instructions to get 
 * [Developing myRobogals on Windows](wiki/Developing-myRobogals-on-Windows)
 
 General tips
-* [Update your fork from the original repo]
+* [Update your fork from the original repo](wiki/Update-your-fork-from-the-original-repo)
