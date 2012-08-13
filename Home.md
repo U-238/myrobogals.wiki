@@ -3,3 +3,6 @@ myRobogals is the global intranet and record-keeping tool for Robogals. It has b
 If you'd like to contribute to developing myRobogals, setup instructions to get your own local development copy running can be found here:
 * [Developing myRobogals on a Mac](wiki/Developing-myRobogals-on-a-Mac)
 * [Developing myRobogals on Windows](wiki/Developing-myRobogals-on-Windows)
+
+General tips
+* [Update your fork from the original repo]
