@@ -36,7 +36,7 @@ In the "myrobogals" directory inside the "myrobogals" directory (yes you read th
 
 Edit the file and fill in the path to your myRobogals directory at the top of the file.
 
-**You must put the full static path to the parent `myrobogals` folder without trailing slashes.**
+**You must put the full static path to the parent `myrobogals` folder without trailing slashes for `ROBOGALS_DIR`.**
 
 
 ## Create the database and import sample data
