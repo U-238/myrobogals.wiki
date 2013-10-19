@@ -2,6 +2,8 @@ Here's how to install a local development copy of myRobogals on Mac OS X.
 
 This guide will be helpful for Linux users too - for the first part, instead install Django using instructions for your specific OS (Google is your friend), then the rest is the same for Linux as for Mac.
 
+These instructions are currently outdated. If you are unable to install a local copy, please refer to the [Windows instructions](Developing-myRobogals-on-Windows).
+
 ## Install Python and Django
 
 We currently use Django 1.3 with Python 2.6. For maximum compatibility with what's running on the live server, it's recommended that you use these versions too. You also need the "pytz" package.
