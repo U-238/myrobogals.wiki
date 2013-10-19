@@ -2,15 +2,23 @@ Here's how to install a local development copy of myRobogals on Windows.
 
 ## Install Python and Django
 
-We currently use Django 1.3 with Python 2.6. For maximum compatibility with the server, it's recommended that you use these versions too. You also need the "pytz" package.
+We currently use Django 1.3 with Python 2.7. For maximum compatibility with the server, it's recommended that you use these versions too.
 
-1. Install [Python for Windows](http://www.python.org/getit/windows/)
-2. Download Django 1.3 (get the .tar.gz file) from http://www.djangoproject.com/download/
-3. Unzip it using 7-Zip
-4. Open a command shell with administrator privileges and run this command in the Django directory: `python setup.py install`
-5. Django is now installed.
-6. Repeat the steps 3 & 4 for pytz, which can be downloaded from http://pypi.python.org/pypi/pytz/#downloads (again get the .tar.gz file)
-7. Also repeat steps 3 & 4 for django_extensions, which can be downloaded from http://pypi.python.org/pypi/django-extensions/#downloads
+The versions of packages currently used are:
+* Django 1.3.7 - http://www.djangoproject.com/download/
+* django_extensions 1.1.1 - https://pypi.python.org/pypi/django-extensions/1.1.1
+* pytz 2013b - https://pypi.python.org/pypi/pytz/2013b#downloads
+* six 1.3.0 - https://pypi.python.org/pypi/six/1.3.0
+
+
+1. Install [Python 2.7 for Windows](http://www.python.org/download/releases/).
+2. Go to the Command Prompt and try to open the Python interpreter by running `python`. If this doesn't work, [add the Python executable folder to your path](http://stackoverflow.com/a/6318188), restart the terminal and try again.
+3. Download the .tar.gz files of the above packages.
+4. Unzip them using 7-Zip.
+5. Open a command shell with administrator privileges and run this command in the Django directory: `python setup.py install`
+6. Django is now installed.
+7. To install the remaining packages, enter their respective folders and run `python setup.py install`.
+8. To verify you have installed the packages, run `help('modules');` from the Python interpreter.
 
 ## Check out the myRobogals repository
 
@@ -27,6 +35,8 @@ Fork the myRobogals repository from Github to create your own copy of it, then c
 In the "myrobogals" directory inside the "myrobogals" directory (yes you read that correctly), copy the file "settings.py.sample" to "settings.py"
 
 Edit the file and fill in the path to your myRobogals directory at the top of the file.
+
+**You must put the full static path to the parent `myrobogals` folder without trailing slashes.**
 
 
 ## Create the database and import sample data
