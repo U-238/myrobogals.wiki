@@ -83,3 +83,19 @@ Open up the file and change the ROBOGALS_DIR to your working directory. Next, sc
 `python manage.py runserver`
 
 The development server will now be running on <http://127.0.0.1:8000/> - click there and you'll see your very own local copy of myRobogals.
+
+## Troubleshooting
+## Insufficient Permissions in Folder
+Sometimes there might be permissions issue with the mySQL database. When trying to start up mySQL for the first time. To check if this is the case, change the directory to where mysql is installed.
+
+`cd /usr/local/var/mysql/`
+
+Check permissions in that folder.
+
+`ls -la`
+
+If _mysql doesn't own everything in that folder, use the following commands to change ownership:
+
+`chown -R _mysql .`
+
+`sudo chown -R _mysql .`
