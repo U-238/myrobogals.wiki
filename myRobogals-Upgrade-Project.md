@@ -13,39 +13,16 @@
 * Performance seems reasonably reliable. Still a few bugs to stamp out.
 * Some manual database modifications will be required when these changes are deployed to production. These have been documented.
 
-## Next phase
+## 30 Dec 2016 status
+* Updated to Django 1.7.11
+* Created initial schemas that actually work
+* Enabled Django timezone features
+* Made most DateTime objects timezone-aware
+* Deployed new myRobogals to production and updated database structure. Converted datetimes in production database to UTC.
 
-Changes required before deployment to production. For each version upgrade, I've looked through the Django release notes for that version and noted issues that may affect myRobogals:
-
-### Django 1.6
-* Maybe enable persistent database connections: https://docs.djangoproject.com/en/1.10/ref/databases/#persistent-database-connections
-* Time zone-aware day, month, and week_day lookups. MySQL needs the timezones imported: https://dev.mysql.com/doc/refman/en/mysql-tzinfo-to-sql.html
-* All BooleanFields must specify a default value (lack of a default value is no longer assumed to be False)
+### Version upgrades to-do
 * Some changes have been made to password resets. Confirm that it still works.
-
-### Django 1.7
-* Schema migrations are now native in Django, rather than through the "south" plugin. Therefore, this also seems like a good version to reset the migrations and take the current database structure as "initial 0001" (because the current migrations are broken).
-* Remove autodiscover() from urls.conf
-* Some changes to SelectDateWidget. Check whether ours still works properly.
-* Check whether this affects us: "Field.choices now allows you to customize the “empty choice” label by including a tuple with an empty string or None for the key and the custom label as the value. The default blank option "----------" will be omitted in this case."
-
-### Timezone-related changes required before deployment
-myRobogals is using the pytz library for timezone conversions, but Django 1.4 introduced timezone support into Django natively. A few things need to be fixed up as a consequence:
-
-* Modify the Event model (workshops) and some associated views to reflect that all times will be stored as UTC, but displayed in local time. Currently, the Event times are stored as local time.
-* Look at all uses of datetime to ensure they are all timezone-aware (most of them already are - workshops were a notable exception)
-* Set active timezone: https://docs.djangoproject.com/en/1.10/ref/utils/#django.utils.timezone.activate
-* Make sure that selection by date range works properly (e.g. reports)
-* General review of timezone-aware code
-
-### Other critical fixes before deployment
 * "rgmedia" files are referenced with a starting slash, but they shouldn't be. These should be using the new staticfiles paradigm anyway
-
-### Deployment to production
-* Deploy new code to server
-* Manually modify database structure (after taking a backup)
-* Delete all existing migrations, and use makemigrations --initial (something like that?) to set this structure as the initial.
-* Run script to convert existing Event (workshop) times in the database to UTC
 
 ### Prepare for developers
 * Create a sample data set
