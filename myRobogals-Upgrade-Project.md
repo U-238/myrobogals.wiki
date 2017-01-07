@@ -25,9 +25,9 @@
 * "rgmedia" is no longer referenced with a starting slash
 * Email sending service works
 * SMS sending service works
+* Create a sample data set
 
 ### Prepare for developers
-* Create a sample data set
 * Create instructions for new developers
 
 **Other developers can start building upon myRobogals at this point! Breakthrough!**
