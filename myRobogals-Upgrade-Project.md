@@ -20,9 +20,11 @@
 * Made most DateTime objects timezone-aware
 * Deployed new myRobogals to production and updated database structure. Converted datetimes in production database to UTC.
 
-### Version upgrades to-do
-* Some changes have been made to password resets. Confirm that it still works.
-* "rgmedia" files are referenced with a starting slash, but they shouldn't be. These should be using the new staticfiles paradigm anyway
+## 7 Jan 2017 Status
+* Password reset works
+* "rgmedia" is no longer referenced with a starting slash
+* Email sending service works
+* SMS sending service works
 
 ### Prepare for developers
 * Create a sample data set
@@ -55,5 +57,3 @@ Django has announced that Django 1.11 will be the last version to support Python
 ### Other
 * Comments
 * Unit tests
-* Fix email sending
-* Fix SMS sending
